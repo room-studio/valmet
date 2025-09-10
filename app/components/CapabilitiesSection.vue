@@ -14,7 +14,7 @@
         </div>
         <h2 class="text-4xl lg:text-6xl font-light text-gray-900 mb-6">
           <span class="font-light">Escanea</span>
-          <span class="font-bold bg-gradient-to-r from-blue-600 to-blue-800 bg-clip-text text-transparent">Todo</span>
+          <span class="font-bold bg-blue-700 bg-clip-text text-transparent">Todo</span>
         </h2>
         <p class="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
           Tecnología láser de precisión que captura cada detalle con exactitud milimétrica,
@@ -27,9 +27,9 @@
         <!-- Left: Image -->
         <div class="relative parallax-slide-left">
           <div class="relative">
-            <div class="absolute inset-0 bg-gradient-to-r from-blue-500/10 to-purple-500/10 rounded-3xl blur-2xl"></div>
-            <div class="relative bg-gradient-to-br from-gray-50 to-gray-100 rounded-3xl p-8 border border-gray-200">
-              <img src="https://placehold.co/600x400/f1f5f9/3b82f6?text=Scanner+in+Action" alt="Escáner en acción" class="w-full h-auto rounded-2xl shadow-lg" />
+            <div class="absolute inset-0 "></div>
+            <div class="relative bg-gradient-to-br from-gray-50 to-gray-100 rounded-3xl ">
+              <img src="https://placehold.co/600x400/f1f5f9/3b82f6?text=Scanner+in+Action" alt="Escáner en acción" class="w-full h-auto rounded-2xl " />
               
               <!-- Floating metrics -->
               <div class="absolute -top-6 -right-6 bg-white rounded-2xl p-6 shadow-xl border border-gray-100">
@@ -45,7 +45,7 @@
         <!-- Right: Features -->
         <div class="space-y-8 parallax-slide-right">
           <div class="flex items-start space-x-4">
-            <div class="flex-shrink-0 w-12 h-12 bg-gradient-to-r from-blue-500 to-blue-600 rounded-xl flex items-center justify-center">
+            <div class="flex-shrink-0 w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center">
               <Icon name="heroicons:bolt" class="w-6 h-6 text-white" />
             </div>
             <div>
@@ -55,7 +55,7 @@
           </div>
 
           <div class="flex items-start space-x-4">
-            <div class="flex-shrink-0 w-12 h-12 bg-gradient-to-r from-purple-500 to-purple-600 rounded-xl flex items-center justify-center">
+            <div class="flex-shrink-0 w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center">
               <Icon name="heroicons:device-phone-mobile" class="w-6 h-6 text-white" />
             </div>
             <div>
@@ -65,7 +65,7 @@
           </div>
 
           <div class="flex items-start space-x-4">
-            <div class="flex-shrink-0 w-12 h-12 bg-gradient-to-r from-green-500 to-green-600 rounded-xl flex items-center justify-center">
+            <div class="flex-shrink-0 w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center">
               <Icon name="heroicons:check-circle" class="w-6 h-6 text-white" />
             </div>
             <div>
@@ -79,8 +79,8 @@
       <!-- Capabilities Grid -->
       <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-6 parallax-stagger">
         <div v-for="capability in capabilities" :key="capability.title" class="text-center group">
-          <div :class="`w-16 h-16 bg-gradient-to-r ${capability.gradient} rounded-2xl flex items-center justify-center mb-4 mx-auto group-hover:scale-110 transition-transform duration-300`">
-            <Icon :name="capability.icon" class="w-8 h-8" :class="capability.iconColor" />
+          <div :class="`w-16 h-16 bg-blue-600 rounded-2xl flex items-center justify-center mb-4 mx-auto group-hover:scale-110 transition-transform duration-300`">
+            <Icon :name="capability.icon" class="w-8 h-8 text-white" />
           </div>
           <h4 class="font-semibold text-gray-900 mb-1">{{ capability.title }}</h4>
           <p class="text-sm text-gray-500">{{ capability.description }}</p>

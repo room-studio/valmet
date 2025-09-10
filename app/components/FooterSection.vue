@@ -17,7 +17,7 @@
       <!-- Copyright -->
       <div class="mt-12 pt-8 border-t border-gray-700 text-center">
         <p class="text-sm text-gray-400">
-          © 2024 Valmet Technologies. Todos los derechos reservados.
+          © 2025 Valmet S.A.C. Todos los derechos reservados.
         </p>
       </div>
     </div>
@@ -27,30 +27,33 @@
 <script setup lang="ts">
 const offices = [
   {
-    title: 'OFICINA PRINCIPAL',
+    title: 'Ramiro Valencia',
     address: `
-      Valmet Technologies Oy<br>
-      Keilasatama 5<br>
-      02150 Espoo, Finland<br>
-      Tel: +358 10 672 0000
+    ramiro.valencia@valmet.com.pe<br>
+    +51 959 924 520<br>
+    Grupo Zonal Nº19, Mz. 2 Lote 1<br>
+    Zona D C.P. S.R. Pachacutec<br>
+    Cerro Colorado, Arequipa
     `
   },
   {
-    title: 'AMÉRICA LATINA',
+    title: 'Amelia Alvis',
     address: `
-      Valmet do Brasil Ltda.<br>
-      Rua Verbo Divino, 1488<br>
-      04719-904 São Paulo, Brasil<br>
-      Tel: +55 11 2102 9700
+    a.alvis@valmet.com.pe<br>
+    +51 952 714 708<br>
+    Grupo Zonal Nº19, Mz. 2 Lote 1<br>
+    Zona D C.P. S.R. Pachacutec<br>
+    Cerro Colorado, Arequipa
     `
   },
   {
-    title: 'CONTACTO GLOBAL',
+    title: 'Irma Chicata',
     address: `
-      info@valmet.com<br>
-      www.valmet.com<br>
-      Soporte 24/7<br>
-      +358 10 672 0000
+irma.chicata@valmet.com.pe<br>
++51 959 648 749<br>
+Grupo Zonal Nº19, Mz. 2 Lote 1<br>
+Zona D C.P. S.R. Pachacutec<br>
+Cerro Colorado, Arequipa
     `
   }
 ]

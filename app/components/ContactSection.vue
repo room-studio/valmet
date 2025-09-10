@@ -10,27 +10,27 @@
           nuestros servicios de escaneo 3D.
         </p>
 
-        <form @submit.prevent="$emit('submit-form')" class="bg-white rounded-2xl p-8 shadow-2xl parallax-scale">
+        <form @submit.prevent="$emit('submit-form')" class=" parallax-scale">
           <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
             <div>
-              <label for="nombres" class="block text-sm font-bold text-gray-700 mb-2">NOMBRES Y APELLIDOS *</label>
+              <label for="nombres" class="block text-sm font-bold text-white mb-2">NOMBRES Y APELLIDOS *</label>
               <input 
                 type="text" 
                 id="nombres" 
                 v-model="form.nombres" 
                 required
-                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors"
+                class="w-full text-white px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-white-500 transition-colors"
                 placeholder="Ingresa tu nombre completo"
               >
             </div>
             <div>
-              <label for="empresa" class="block text-sm font-bold text-gray-700 mb-2">EMPRESA *</label>
+              <label for="empresa" class="block text-sm font-bold text-white mb-2">EMPRESA *</label>
               <input 
                 type="text" 
                 id="empresa" 
                 v-model="form.empresa" 
                 required
-                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors"
+                class="w-full text-white px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-white-500 transition-colors"
                 placeholder="Nombre de tu empresa"
               >
             </div>
@@ -38,24 +38,24 @@
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
             <div>
-              <label for="telefono" class="block text-sm font-bold text-gray-700 mb-2">TELÉFONO *</label>
+              <label for="telefono" class="block text-sm font-bold text-white mb-2">TELÉFONO *</label>
               <input 
                 type="tel" 
                 id="telefono" 
                 v-model="form.telefono" 
                 required
-                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors"
+                class="w-full text-white px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-white-500 transition-colors"
                 placeholder="+1 234 567 8900"
               >
             </div>
             <div>
-              <label for="email" class="block text-sm font-bold text-gray-700 mb-2">EMAIL *</label>
+              <label for="email" class="block text-sm font-bold text-white mb-2">EMAIL *</label>
               <input 
                 type="email" 
                 id="email" 
                 v-model="form.email" 
                 required
-                class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors"
+                class="w-full text-white px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-white-500 transition-colors"
                 placeholder="tu@email.com"
               >
             </div>
@@ -75,7 +75,7 @@
           <button 
             type="submit" 
             :disabled="isSubmitting"
-            class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 px-8 rounded-lg transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+            class="w-full bg-blue-100 hover:bg-blue-700 text-blue-700 hover:text-white font-bold py-4 px-8 rounded-lg transition-colors disabled:opacity-50 cursor-pointer"
           >
             <span v-if="!isSubmitting">ENVIAR SOLICITUD</span>
             <span v-else>ENVIANDO...</span>

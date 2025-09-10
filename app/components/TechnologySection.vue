@@ -1,3 +1,8 @@
+<script setup lang="ts">
+import { NuxtLink } from '#components';
+
+</script>
+
 <template>
   <section class="relative py-24 bg-gradient-to-br from-slate-50 to-blue-50 overflow-hidden">
     <!-- Background Elements -->
@@ -16,7 +21,7 @@
             </div>
             <h2 class="text-4xl lg:text-5xl font-light text-gray-900 mb-6">
               <span class="font-light">Tecnología de</span><br>
-              <span class="font-bold bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">Vanguardia</span>
+              <span class="font-bold text-blue-600">Vanguardia</span>
             </h2>
             <div class="w-20 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mb-8"></div>
           </div>
@@ -47,10 +52,10 @@
 
           <!-- CTA -->
           <div class="flex flex-wrap gap-4">
-            <button class="bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white px-6 py-3 rounded-xl font-medium transition-all duration-300 transform hover:scale-105 shadow-lg">
+            <NuxtLink class="bg-gradient-to-r from-blue-600 to-blue-700 hover:from-blue-700 hover:to-blue-800 text-white px-6 py-3 rounded-xl font-medium transition-all duration-300 transform hover:scale-105 shadow-lg cursor-pointer">
               Ver Especificaciones
-            </button>
-            <button class="bg-white/80 backdrop-blur-sm text-gray-700 px-6 py-3 rounded-xl font-medium border border-gray-200 hover:bg-white transition-all duration-300">
+            </NuxtLink>
+            <button class="bg-white/80 backdrop-blur-sm text-gray-700 px-6 py-3 rounded-xl font-medium border border-gray-200 hover:bg-white transition-all duration-300 cursor-pointer">
               Descargar Brochure
             </button>
           </div>
@@ -60,7 +65,7 @@
         <div class="relative parallax-slide-right">
           <div class="relative">
             <!-- Main image container -->
-            <div class="relative bg-gradient-to-br from-white to-gray-50 rounded-3xl p-8 shadow-2xl border border-gray-100">
+            <div class="relative rounded-3xl">
               <img src="https://placehold.co/600x400/f8fafc/3b82f6?text=NimbleTrack+Technology" alt="Tecnología NimbleTrack" class="w-full h-auto rounded-2xl" />
 
               <!-- Floating elements -->

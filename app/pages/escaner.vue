@@ -1,10 +1,10 @@
 <template>
   <div class="min-h-screen">
     <!-- Hero Section -->
-    <section class="relative min-h-screen bg-gradient-to-br from-slate-900 via-blue-900 to-slate-800 overflow-hidden">
+    <section class="relative min-h-screen bg-slate-900 overflow-hidden">
       <!-- Background Pattern -->
-      <div class="absolute inset-0 opacity-10">
-        <div class="absolute inset-0 bg-gradient-radial from-blue-500/20 via-transparent to-transparent"></div>
+      <div class="absolute inset-0 opacity-5">
+        <div class="absolute inset-0 bg-blue-700/10"></div>
       </div>
 
       <!-- Floating Elements -->
@@ -20,11 +20,11 @@
               <!-- Logo -->
               <div class="mb-12 parallax-fade-in">
                 <div class="flex items-center space-x-4">
-                  <div class="w-12 h-12 bg-gradient-to-r from-blue-400 to-blue-600 rounded-lg flex items-center justify-center">
-                    <span class="text-white font-bold text-xl">V</span>
+                  <div class="w-16 h-16 bg-blue-700 rounded-lg flex items-center justify-center">
+                    <span class="text-white font-bold text-2xl">V</span>
                   </div>
                   <div>
-                    <h2 class="text-2xl font-bold">VALMET</h2>
+                    <h2 class="text-2xl font-bold text-white">VALMET</h2>
                     <p class="text-blue-300 text-sm">3D SCANNING SOLUTIONS</p>
                   </div>
                 </div>
@@ -32,33 +32,33 @@
 
               <!-- Title -->
               <div class="mb-8 parallax-slide-left">
-                <h1 class="text-5xl lg:text-7xl font-light leading-tight mb-6">
+                <h1 class="text-5xl lg:text-7xl font-light leading-tight mb-6 text-white">
                   <span class="font-extralight text-gray-300">Servicios de</span><br>
-                  <span class="font-bold bg-gradient-to-r from-blue-400 to-blue-600 bg-clip-text text-transparent">Escaneo</span><br>
+                  <span class="font-bold text-blue-400">Escaneo</span><br>
                   <span class="font-bold">NimbleTrack</span>
                 </h1>
-                <div class="w-24 h-1 bg-gradient-to-r from-blue-400 to-blue-600 mb-8"></div>
+                <div class="w-24 h-1 bg-blue-700 mb-8"></div>
               </div>
 
               <!-- Claims -->
               <div class="space-y-6 mb-12 parallax-fade-in" style="animation-delay: 0.3s;">
                 <div class="flex items-center space-x-4">
-                  <div class="w-2 h-2 bg-blue-400 rounded-full"></div>
-                  <p class="text-xl font-light">Alta Precisión Milimétrica</p>
+                  <div class="w-4 h-4 bg-blue-700 rounded-full"></div>
+                  <p class="text-xl font-light text-white">Alta Precisión Milimétrica</p>
                 </div>
                 <div class="flex items-center space-x-4">
-                  <div class="w-2 h-2 bg-blue-400 rounded-full"></div>
-                  <p class="text-xl font-light">Tecnología Portátil Avanzada</p>
+                  <div class="w-4 h-4 bg-blue-700 rounded-full"></div>
+                  <p class="text-xl font-light text-white">Tecnología Portátil Avanzada</p>
                 </div>
                 <div class="flex items-center space-x-4">
-                  <div class="w-2 h-2 bg-blue-400 rounded-full"></div>
-                  <p class="text-xl font-light">Eficiencia Operativa Superior</p>
+                  <div class="w-4 h-4 bg-blue-700 rounded-full"></div>
+                  <p class="text-xl font-light text-white">Eficiencia Operativa Superior</p>
                 </div>
               </div>
 
               <!-- CTA Button -->
               <div class="parallax-fade-in" style="animation-delay: 0.6s;">
-                <button @click="scrollToContact" class="group bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-white px-8 py-4 rounded-full font-medium transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl">
+                <button @click="scrollToContact" class="group bg-blue-700 hover:bg-blue-800 text-white px-8 py-4 rounded-lg font-medium transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl">
                   Solicitar Información
                   <span class="ml-2 group-hover:translate-x-1 transition-transform duration-300">→</span>
                 </button>
@@ -68,22 +68,22 @@
             <!-- Equipment Image -->
             <div class="lg:col-span-5 relative parallax-zoom">
               <div class="relative">
-                <div class="absolute inset-0 bg-gradient-to-r from-blue-500/20 to-purple-500/20 rounded-3xl blur-3xl"></div>
-                <div class="relative bg-gradient-to-br from-slate-800 to-slate-900 rounded-3xl p-8 border border-slate-700">
+                <div class="absolute inset-0 bg-blue-700/10 rounded-3xl blur-3xl"></div>
+                <div class="relative bg-slate-800 rounded-3xl p-8 border border-slate-700">
                   <img src="https://placehold.co/500x400/1e293b/3b82f6?text=NimbleTrack+Scanner" alt="Equipo de escaneo NimbleTrack" class="w-full h-auto rounded-2xl" />
                   
                   <!-- Floating stats -->
-                  <div class="absolute -top-4 -right-4 bg-white/10 backdrop-blur-md rounded-2xl p-4 border border-white/20">
+                  <div class="absolute -top-4 -right-4 bg-slate-800/90 backdrop-blur-md rounded-2xl p-6 border border-slate-600">
                     <div class="text-center">
-                      <div class="text-2xl font-bold text-blue-400">±0.025mm</div>
-                      <div class="text-xs text-gray-300">Precisión</div>
+                      <div class="text-3xl font-bold text-white">±0.025mm</div>
+                      <div class="text-sm text-gray-300">Precisión</div>
                     </div>
                   </div>
                   
-                  <div class="absolute -bottom-4 -left-4 bg-white/10 backdrop-blur-md rounded-2xl p-4 border border-white/20">
+                  <div class="absolute -bottom-4 -left-4 bg-slate-800/90 backdrop-blur-md rounded-2xl p-6 border border-slate-600">
                     <div class="text-center">
-                      <div class="text-2xl font-bold text-blue-400">1.3M</div>
-                      <div class="text-xs text-gray-300">Puntos/seg</div>
+                      <div class="text-3xl font-bold text-white">1.3M</div>
+                      <div class="text-sm text-gray-300">Puntos/seg</div>
                     </div>
                   </div>
                 </div>
@@ -96,8 +96,8 @@
       <!-- Scroll indicator -->
       <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 text-white/60 animate-bounce">
         <div class="flex flex-col items-center space-y-2">
-          <span class="text-sm">Scroll</span>
-          <div class="w-px h-8 bg-gradient-to-b from-white/60 to-transparent"></div>
+          <span class="text-sm text-white">Scroll</span>
+          <div class="w-px h-8 bg-white/60"></div>
         </div>
       </div>
     </section>
@@ -131,6 +131,13 @@
 
     <!-- Footer -->
     <FooterSection />
+
+    <!-- WhatsApp Button -->
+    <WhatsAppButton 
+      phone-number="+51987654321"
+      message="Hola, me interesa conocer más sobre los servicios de escaneo NimbleTrack de VALMET"
+      tooltip-text="Contáctanos por WhatsApp"
+    />
   </div>
 </template>
 
@@ -393,9 +400,9 @@ onMounted(() => {
   }
 }
 
-/* Gradient utilities */
+/* Utilities */
 .bg-gradient-radial {
-  background: radial-gradient(circle at 25% 25%, #3b82f6 0%, transparent 50%), 
+  background: radial-gradient(circle at 25% 25%, #1d4ed8 0%, transparent 50%), 
               radial-gradient(circle at 75% 75%, #1e40af 0%, transparent 50%);
 }
 </style>
