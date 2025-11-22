@@ -32,10 +32,11 @@
 
               <!-- Title -->
               <div class="mb-8 parallax-slide-left">
-                <h1 class="text-5xl lg:text-7xl font-light leading-tight mb-6 text-white">
-                  <span class="font-extralight text-gray-300">Servicios de</span><br>
-                  <span class="font-bold text-blue-400">Escaneo</span><br>
-                  <span class="font-bold">NimbleTrack</span>
+                <h1 class="text-4xl lg:text-6xl font-light leading-tight mb-6 text-white">
+                  <span class="font-bold text-gray-300">¿QUÉ ES EL ESCANEO LÁSER 3D?</span>
+                  <!-- <br> -->
+                  <!-- <span class="font-bold text-blue-400">Escaneo</span><br>
+                  <span class="font-bold">NimbleTrack</span> -->
                 </h1>
                 <div class="w-24 h-1 bg-blue-700 mb-8"></div>
               </div>
@@ -44,16 +45,16 @@
               <div class="space-y-6 mb-12 parallax-fade-in" style="animation-delay: 0.3s;">
                 <div class="flex items-center space-x-4">
                   <div class="w-4 h-4 bg-blue-700 rounded-full"></div>
-                  <p class="text-xl font-light text-white">Alta Precisión Milimétrica</p>
+                  <p class="text-xl font-light text-white">El escaneo láser 3D digitaliza objetos, superficies o espacios en modelos tridimensionales precisos. Genera nubes de puntos con gran exactitud en un proceso rápido, seguro y versátil, aplicado en ingeniería, arquitectura, automoción, arte, cine, salud y educación.</p>
                 </div>
-                <div class="flex items-center space-x-4">
+                <!-- <div class="flex items-center space-x-4">
                   <div class="w-4 h-4 bg-blue-700 rounded-full"></div>
                   <p class="text-xl font-light text-white">Tecnología Portátil Avanzada</p>
                 </div>
                 <div class="flex items-center space-x-4">
                   <div class="w-4 h-4 bg-blue-700 rounded-full"></div>
                   <p class="text-xl font-light text-white">Eficiencia Operativa Superior</p>
-                </div>
+                </div> -->
               </div>
 
               <!-- CTA Button -->
